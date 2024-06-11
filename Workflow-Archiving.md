@@ -1,4 +1,4 @@
-# Archiving methods
+# Archiving methods (a.k.a. "Workflow Archiving")
 
 **Design, workflows vs methods:**
 Internally, CBAS uses the term "method" to refer to the representation of a WDL and its associated inputs and outputs. The [design doc](https://docs.google.com/document/d/1sjSxEzctLP67LeCSZ6BO8pi6pXq2C18n8tBg6LZFAkI/edit) for this feature is called "workflow archiving" and not "method archiving" because users often refer to the WDL/input/output bundle as a "workflow".
