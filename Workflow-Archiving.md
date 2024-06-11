@@ -6,7 +6,7 @@ It's useful to users because our users constantly iterate on their WDLs. At the 
 **Design and terminology**
 Internally, CBAS uses the term "method" to refer to the representation of a WDL and its associated inputs and outputs. The [design doc](https://docs.google.com/document/d/1sjSxEzctLP67LeCSZ6BO8pi6pXq2C18n8tBg6LZFAkI/edit) for this feature is called "workflow archiving" and not "method archiving" because users often refer to the WDL/input/output bundle as a "workflow".
 
-**"Archiving" is synonymous with a "soft" or "logical" delete** -- in other words, we do not actually delete any rows from database tables when a user archives a method. Instead, we update the method's "status" field to indicate that the method should be considered "archived".
+**"Archiving" is synonymous with a "soft" or "logical" delete**: in other words, we do not actually delete any rows from database tables when a user archives a method. Instead, we update the method's "status" field to indicate that the method should be considered "archived".
 
 **Method Status:**
 At the time of this writing, there are two statuses, both related to this problem: `ARCHIVED` and `ACTIVE`. The method's status field is a String type to leave open the possibility that we would add more statuses, and so that it can follow a similar implementation pattern as statuses for run sets.
