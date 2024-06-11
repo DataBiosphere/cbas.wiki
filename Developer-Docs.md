@@ -1,4 +1,4 @@
-# Developer Documentation
+# What are Developer Docs?
 
 This section is intended to help developers understand how CBAS works under the hood. It should include things like:
 * Explanations of how information flows through the code
