@@ -5,7 +5,7 @@ See [Micrometer documentation](https://docs.micrometer.io/micrometer/reference/c
 
 ### How to find these metrics in Azure Portal?
 
-Instructions on how to find such metrics are [here](https://broadworkbench.atlassian.net/wiki/spaces/WX/pages/2664398887/Azure+App+Operations#Custom-metrics).
+Instructions are [here](https://broadworkbench.atlassian.net/wiki/spaces/WX/pages/2664398887/Azure+App+Operations#Custom-metrics).
 
 ### List of metrics 
 Below are list of metrics emitted from CBAS via Micrometer as of 2024-07-02:
