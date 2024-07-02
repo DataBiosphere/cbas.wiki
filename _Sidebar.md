@@ -3,4 +3,5 @@
 # Developer Docs
 - [[What are Developer Docs?]]
 - [[Workflow Archiving]]
+- [[Metrics]]
 
