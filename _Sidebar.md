@@ -4,4 +4,6 @@
 - [[What are Developer Docs?]]
 - [[Workflow Archiving]]
 - [[Metrics]]
+- APIs
+  - [[Capabilities API]]
 
