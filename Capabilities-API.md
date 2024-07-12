@@ -7,7 +7,7 @@ For example, Terra UI can query CBAS' Capabilities API and look for a key `submi
 The structure of the Capabilities API response is:
 - a flat list of key-value pairs where keys are strings and values are of primitive types
 - keys use dot notation to group related keys into a namespace, e.g. `submission.limits`
-- keys use hyphen-separation to delimit words within a single term, e.g. `workflow.private-workflows.github`
+- keys use hyphen-separation to delimit words within a single term, e.g. `new-feature-namespace.feature-name`
 - **for new features added after introduction of capabilities API**: values are true if the feature is enabled, false otherwise
 
 ## Developers
